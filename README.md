@@ -1,10 +1,31 @@
-# Career-Ops
-
-[English](README.md) | [Español](README.es.md)
+# Career-Ops — Camilo Avila's QA Automation Edition
 
 <p align="center">
-  <a href="https://x.com/santifer"><img src="docs/hero-banner.jpg" alt="Career-Ops — Multi-Agent Job Search System" width="800"></a>
+  <a href="https://github.com/santifer/career-ops"><img src="docs/hero-banner.jpg" alt="Career-Ops — Multi-Agent Job Search System" width="800"></a>
 </p>
+
+> **Based on [career-ops](https://github.com/santifer/career-ops) by [@santifer](https://github.com/santifer)** — AI job search system customized for QA Automation Engineers
+
+---
+
+## Overview of Changes
+
+This fork is pre-configured for **Senior QA Automation Engineers** seeking FinTech roles:
+
+| Feature | Original | This Fork |
+|---------|----------|----------|
+| Target Roles | AI/ML, LLMOps | QA Automation, QA Lead, SDET |
+| Companies | 45+ AI companies | Stripe, Checkout.com, Adyen + 40+ |
+| Salary Range | $150K-200K | $60K-120K USD |
+| Location | US-based | Spain (100% remote, US hours) |
+| Experience | ML/AI focused | 13 years QA automation |
+
+### Key Customizations
+
+- **Archetypes:** QA Automation Engineer, QA Lead/Manager, Test Strategy Architect, Platform/SDET
+- **Tech Stack:** Cypress, TypeScript, Python, Selenium, Appium, AWS, Docker
+- **Companies:** FinTech focus (Stripe, Checkout.com, PayPal, Klarna, Plaid)
+- **Portal Scanner:** Pre-configured for QA roles at 45+ companies
 
 <p align="center">
   <em>I spent months applying to jobs the hard way. So I engineered the system I wish I had.</em><br>
@@ -52,7 +73,7 @@ Career-ops is agentic: Claude Code navigates career pages with Playwright, evalu
 
 > **Heads up: the first evaluations won't be great.** The system doesn't know you yet. Feed it context -- your CV, your career story, your proof points, your preferences, what you're good at, what you want to avoid. The more you nurture it, the better it gets. Think of it as onboarding a new recruiter: the first week they need to learn about you, then they become invaluable.
 
-Built by someone who used it to evaluate 740+ job offers, generate 100+ tailored CVs, and land a Head of Applied AI role. [Read the full case study](https://santifer.io/career-ops-system).
+Built by [santifer](https://santifer.io) who used it to evaluate 740+ job offers, generate 100+ tailored CVs, and land a Head of Applied AI role. This fork customized for QA Automation Engineers. [Read the full case study](https://santifer.io/career-ops-system).
 
 ## Features
 
